@@ -1,0 +1,55 @@
+#include <iostream>
+
+using namespace std;
+
+class Node
+{
+
+public:
+	int value;
+	Node* next;
+	Node* prev;
+
+};
+
+
+
+void insrtatbeginning(Node * &head,int value)
+{
+
+	Node* new_node = new Node();
+
+	new_node->value = value;
+	new_node->next = head;
+
+	head = new_node;
+	
+}
+void print(Node* head)
+{
+
+	while (head != NULL)
+	{
+
+		cout << head->value << endl;
+		head = head->next;
+
+	}
+
+
+}
+
+
+int main()
+{
+	Node* head=NULL;
+
+insrtatbeginning(head,1);
+insrtatbeginning(head,2);
+insrtatbeginning(head,3);
+insrtatbeginning(head,4);
+
+print(head);
+
+
+}
